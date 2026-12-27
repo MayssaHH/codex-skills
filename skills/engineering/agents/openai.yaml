@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering"
+  short_description: "Build, debug, and evaluate with clear trade-offs"
+  default_prompt: "Use $engineering to investigate this task, carry out agreed changes, and flag decisions that need my input."
