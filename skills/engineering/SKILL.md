@@ -1,5 +1,6 @@
 ---
 name: engineering
+license: MIT
 description: "Engineering guidance for project planning, software implementation, debugging, optimization, Git delivery, and computational experiments. Use the request and project context to decide what to investigate, discuss, change, or verify. Exclude general Q&A, manuscript writing, and unrelated document work."
 ---
 

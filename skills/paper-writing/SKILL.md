@@ -1,5 +1,6 @@
 ---
 name: paper-writing
+license: MIT
 description: "Use for scientific writing, including framing research contributions from evidence, planning a paper and its figures, drafting or editing academic prose in the author’s voice, and critically reviewing manuscripts, claims, citations and LaTeX. Applies especially to AI and ML papers. Exclude general writing, coding and running experiments."
 ---
 

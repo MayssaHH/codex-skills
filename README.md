@@ -1,6 +1,6 @@
 # Codex Skills
 
-These two skills help you build research software and write scientific papers with Codex. Describe what you need in plain language. Codex handles routine work and brings decisions about methods, cost, and interpretation back to you.
+Codex skills for software engineering and scientific writing.
 
 | Skill | What it helps with |
 | --- | --- |
@@ -9,9 +9,7 @@ These two skills help you build research software and write scientific papers wi
 
 ## Install
 
-Use a recent version of [GitHub CLI](https://cli.github.com/) that supports [`gh skill install`](https://cli.github.com/manual/gh_skill_install). This repository is private. If you need to sign in, run `gh auth login` with a GitHub account that has access.
-
-Run the command for the skill you want in your terminal.
+Use [GitHub CLI](https://cli.github.com/) with [`gh skill install`](https://cli.github.com/manual/gh_skill_install) support. Run the command for the skill you want in your terminal.
 
 ```bash
 gh skill install MayssaHH/codex-skills engineering --agent codex --scope user
@@ -54,3 +52,7 @@ If you installed both skills with GitHub CLI, use this command to [review and ap
 ```bash
 gh skill update engineering paper-writing
 ```
+
+## License
+
+[MIT](LICENSE)
